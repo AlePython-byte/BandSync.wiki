@@ -10,7 +10,7 @@ BandSync tiene **15 historias de usuario** que cubren todos los módulos del sis
 |--------|--------|-----------|
 | [HU-001](#hu-001---registro-de-banda) | Registro de banda | ALTA |
 | [HU-002](#hu-002---incorporación-de-integrantes-con-rol-específico) | Incorporación de integrantes con rol específico |  ALTA |
-| [HU-003](#hu-003---programación-de-ensayo) | Programación de ensayo | 🔴 ALTA |
+| [HU-003](#hu-003---programación-de-ensayo) | Programación de ensayo |  ALTA |
 | [HU-004](#hu-004---registro-de-show-o-presentación) | Registro de show o presentación |  ALTA |
 | [HU-005](#hu-005---generación-de-rider-técnico) | Generación de rider técnico |  MEDIA |
 | [HU-006](#hu-006---creación-de-contrato-de-show) | Creación de contrato de show |  ALTA |
